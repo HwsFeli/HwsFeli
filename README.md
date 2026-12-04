@@ -1,11 +1,11 @@
 ## Hi there 👋
 
 
-Please refer to me as Feli, or Bri, or Bryan. I'm an IT student studying Cyber Security. And a N Italy hetalia kinnie. I have AUDHD, OCD and Social anxiety. 
+Please refer to me as Feli, or Bri, or Bryan. I'm an IT student studying Cyber Security. I'm a big Veneziano fan. I have AUDHD, OCD and Social anxiety. 
 
 
 I'm open to interacting with anyone and roleplaying but I am shy and not very good at typing, please don't take it personally if I seem dry in replies.
-I am a big fan of hetalia musicals and love to chat about them, Hetaoni, Dreamtalia, HetaAR. I love psychoanalyzing Hetalia. 
+I am a big fan of hetalia musicals and love to chat about them. I like RPG games like Hetaoni, Dreamtalia, HetaAR. I also love psychoanalyzing Hetalia. 
 
 **Please boop to interact or whisper. I am shy to apporach first**
 **If I am AFK, please send a whisper**
