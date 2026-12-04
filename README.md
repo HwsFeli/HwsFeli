@@ -6,6 +6,7 @@ Please refer to me as Feli, or Bri, or Bryan. I'm an IT student studying Cyber S
 
 I'm open to interacting with anyone and roleplaying but I am shy and not very good at typing, please don't take it personally if I seem dry in replies.
 I am a big fan of hetalia musicals and love to chat about them. I like RPG games like Hetaoni, Dreamtalia, HetaAR. I also love psychoanalyzing Hetalia. 
+I love RVB, DSMP as well. Big fan of Ctommy
 
 **Please boop to interact or whisper. I am shy to apporach first**
 **If I am AFK, please send a whisper**
