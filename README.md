@@ -1,16 +1,26 @@
 ## Hi there 👋
 
+
+Please refer to me as Feli, or Bri, or Bryan. I'm an IT student. And a N Italy hetalia kinnie. I have AUDHD, OCD and Social anxiety. 
+
+
+I'm open to interacting with anyone and roleplaying but I am shy and not very good at typing, please don't take it personally if I seem dry in replies.
+I am a big fan of hetalia musicals and love to chat about them, Hetaoni, Dreamtalia, HetaAR. I love psychoanalyzing Hetalia. 
+
+**Please boop to interact or whisper. I am shy to apporach first**
+**If I am AFK, please send a whisper**
+
+
+
+**Dni: Ableists, Misogynists, Transphobes, Homophobes**
+
+**Ships I like with Feli: Gerita, Engita, Ameita, Itapan, Canita, Rusita**
+
+
+
+
+
+
+
 <!--
 **HwsFeli/HwsFeli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
