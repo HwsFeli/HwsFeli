@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-Please refer to me as Feli, or Bri, or Bryan. I'm an IT student. And a N Italy hetalia kinnie. I have AUDHD, OCD and Social anxiety. 
+Please refer to me as Feli, or Bri, or Bryan. I'm an IT student studying Cyber Security. And a N Italy hetalia kinnie. I have AUDHD, OCD and Social anxiety. 
 
 
 I'm open to interacting with anyone and roleplaying but I am shy and not very good at typing, please don't take it personally if I seem dry in replies.
