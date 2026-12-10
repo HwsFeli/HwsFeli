@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-Please refer to me as Feli, or Bri, or Bryan. I'm an IT student studying Cyber Security. I'm a big Veneziano fan. I have AUDHD, OCD and Social anxiety. 
+Please refer to me as Feli, or Bri, or Bryan. I'm an IT student studying Cyber Security. I'm a big Veneziano fan and I kin him. I have AUDHD, OCD and Social anxiety. 
 
 
 I'm open to interacting with anyone and roleplaying but I am shy and not very good at typing, please don't take it personally if I seem dry in replies.
@@ -19,6 +19,7 @@ I love RVB, DSMP as well. Big fan of Ctommy
 
 **I also ship many rare pairings in Hetalia like Gerfra, Canmano**
 
+I am aro ace. 
 
 
 
@@ -28,3 +29,14 @@ I love RVB, DSMP as well. Big fan of Ctommy
 
 <!--
 **HwsFeli/HwsFeli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+
+
+
+
+
+
+
+
+
+
