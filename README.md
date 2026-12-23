@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-Please refer to me as Feli, or Bri, or Bryan. I'm an IT student studying Cyber Security. I'm a big Veneziano fan and I kin him. I have AUDHD, OCD and Social anxiety. 
+Please refer to me as Feli, or Bri, or Bryan. I'm an IT student studying Cyber Security. I'm a big Veneziano fan and I kin him. I have AUDHD, OCD and Social anxiety. INTP 6w7
 
 
 I'm open to interacting with anyone and roleplaying but I am shy and not very good at typing, please don't take it personally if I seem dry in replies or alternativelly if I seem too excited sorry.
